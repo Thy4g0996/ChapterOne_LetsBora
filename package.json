@@ -1,0 +1,16 @@
+{
+  "name": "chapterone_letsbora",
+  "version": "1.0.0",
+  "description": "Iniciando aprendizado Dev. Um dia chego Lá!!!",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "next": "^13.1.6",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
